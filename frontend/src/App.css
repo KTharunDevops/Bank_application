@@ -1,0 +1,885 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', Arial, sans-serif;
+  background: #0b1225;
+  color: #ffffff;
+}
+
+button, input {
+  font: inherit;
+}
+
+.login-page {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 15% 30%, rgba(69, 78, 180, 0.18), transparent 35%),
+    radial-gradient(circle at 85% 80%, rgba(131, 58, 180, 0.14), transparent 35%),
+    #0b1225;
+  display: flex;
+  flex-direction: column;
+}
+
+.rainbow-line {
+  height: 5px;
+  background: linear-gradient(
+    90deg,
+    #ff3b5c,
+    #ff9233,
+    #ffd43b,
+    #37c978,
+    #21b9f3,
+    #557bff,
+    #a855f7
+  );
+}
+
+.bank-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 28px 8%;
+}
+
+.bank-logo {
+  width: 49px;
+  height: 49px;
+  border-radius: 15px;
+  background: linear-gradient(135deg, #ff3b5c, #a855f7, #21b9f3);
+  display: grid;
+  place-items: center;
+  font-weight: 800;
+  font-size: 19px;
+}
+
+.bank-header h2 {
+  margin: 0;
+  font-size: 17px;
+  letter-spacing: 1.4px;
+}
+
+.bank-header span {
+  color: #9daac4;
+  font-size: 11px;
+  letter-spacing: 4px;
+}
+
+.login-container {
+  width: 84%;
+  max-width: 1180px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 440px;
+  align-items: center;
+  gap: 65px;
+  padding: 45px 0;
+}
+
+.welcome-tag {
+  display: inline-block;
+  color: #c8b4ff;
+  background: rgba(168, 85, 247, 0.13);
+  border: 1px solid rgba(168, 85, 247, 0.3);
+  border-radius: 30px;
+  padding: 9px 16px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.3px;
+}
+
+.welcome-section h1 {
+  font-size: clamp(36px, 5vw, 60px);
+  line-height: 1.15;
+  margin: 27px 0 20px;
+  letter-spacing: -2px;
+}
+
+.welcome-section h1 span {
+  background: linear-gradient(
+    90deg,
+    #ff6685,
+    #ffb45c,
+    #57dfaa,
+    #5caeff,
+    #bd8bff
+  );
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.welcome-section > p {
+  color: #a8b4ca;
+  line-height: 1.8;
+  max-width: 480px;
+  font-size: 15px;
+}
+
+.feature-list {
+  margin-top: 32px;
+  display: grid;
+  gap: 17px;
+  color: #d6deed;
+  font-size: 14px;
+}
+
+.feature-list div::first-letter {
+  color: #57dfaa;
+}
+
+.color-decoration {
+  display: flex;
+  gap: 9px;
+  margin-top: 42px;
+}
+
+.color-decoration span {
+  height: 7px;
+  width: 43px;
+  border-radius: 20px;
+}
+
+.color-red { background: #ff3b5c; }
+.color-orange { background: #ff9233; }
+.color-yellow { background: #ffd43b; }
+.color-green { background: #37c978; }
+.color-blue { background: #21b9f3; }
+.color-purple { background: #a855f7; }
+
+.login-card {
+  background: rgba(25, 37, 64, 0.92);
+  border: 1px solid rgba(148, 163, 184, 0.17);
+  border-radius: 24px;
+  padding: 36px;
+  box-shadow: 0 25px 70px rgba(0, 0, 0, 0.35);
+}
+
+.login-card-heading {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.login-icon {
+  width: 51px;
+  height: 51px;
+  margin: 0 auto 16px;
+  border-radius: 16px;
+  display: grid;
+  place-items: center;
+  font-size: 25px;
+  background: linear-gradient(135deg, #a855f7, #3b82f6);
+}
+
+.login-card-heading h2 {
+  margin: 0 0 9px;
+  font-size: 25px;
+}
+
+.login-card-heading p {
+  color: #9baac4;
+  font-size: 13px;
+}
+
+.login-card form {
+  display: flex;
+  flex-direction: column;
+}
+
+.login-card label {
+  color: #dce5f5;
+  font-size: 13px;
+  font-weight: 600;
+  margin: 17px 0 9px;
+}
+
+.login-card input {
+  width: 100%;
+  padding: 15px;
+  border-radius: 11px;
+  background: #111d35;
+  color: #ffffff;
+  border: 1px solid #34445f;
+  outline: none;
+  font-size: 14px;
+}
+
+.login-card input:focus {
+  border-color: #a855f7;
+  box-shadow: 0 0 0 3px rgba(168, 85, 247, 0.13);
+}
+
+.login-card input::placeholder {
+  color: #71809b;
+}
+
+.login-button {
+  margin-top: 25px;
+  padding: 16px;
+  border: 0;
+  border-radius: 11px;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+  background: linear-gradient(
+    100deg,
+    #e94b8a,
+    #9b5cf6,
+    #368cf5,
+    #20b8cf
+  );
+  transition: transform 0.2s, filter 0.2s;
+}
+
+.login-button:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.13);
+}
+
+.login-button span {
+  margin-left: 8px;
+}
+
+.demo-credentials {
+  margin-top: 25px;
+  padding: 16px;
+  border-radius: 12px;
+  background: rgba(84, 103, 144, 0.13);
+  border: 1px dashed #50617f;
+}
+
+.demo-credentials strong {
+  font-size: 10px;
+  color: #c6a8ff;
+  letter-spacing: 1px;
+}
+
+.demo-credentials p {
+  color: #aab8d0;
+  font-size: 12px;
+  margin: 10px 0 0;
+}
+
+.demo-credentials b {
+  color: #ffffff;
+}
+
+.error-message {
+  color: #ff8196;
+  background: rgba(255, 59, 92, 0.1);
+  padding: 11px;
+  border-radius: 8px;
+  font-size: 12px;
+  margin-top: 14px;
+}
+
+.login-footer {
+  text-align: center;
+  color: #7f8da8;
+  font-size: 11px;
+  margin-top: 23px;
+}
+
+.page-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 22px 8%;
+  border-top: 1px solid rgba(148, 163, 184, 0.12);
+  color: #77859f;
+  font-size: 11px;
+}
+
+.success-screen {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: #0b1225;
+}
+
+.success-card {
+  width: 100%;
+  max-width: 480px;
+  text-align: center;
+  padding: 45px 30px;
+  border-radius: 22px;
+  background: #192540;
+  border: 1px solid #405071;
+}
+
+.success-icon {
+  margin: 0 auto 20px;
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 32px;
+  background: linear-gradient(135deg, #37c978, #21b9f3);
+}
+
+.success-card h1 {
+  font-size: 25px;
+}
+
+.success-card p {
+  color: #aab8d0;
+}
+
+.demo-note {
+  font-size: 12px;
+}
+
+.success-card button {
+  margin-top: 20px;
+  padding: 13px 30px;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+  background: linear-gradient(100deg, #e94b8a, #9b5cf6, #368cf5);
+}
+
+@media (max-width: 850px) {
+  .login-container {
+    grid-template-columns: 1fr;
+    width: 88%;
+    gap: 40px;
+  }
+
+  .welcome-section {
+    text-align: center;
+  }
+
+  .welcome-section > p {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .feature-list {
+    text-align: left;
+    max-width: 280px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .color-decoration {
+    justify-content: center;
+  }
+
+  .login-card {
+    max-width: 480px;
+    width: 100%;
+    margin: auto;
+  }
+}
+
+@media (max-width: 500px) {
+  .bank-header {
+    padding: 22px 6%;
+  }
+
+  .bank-header h2 {
+    font-size: 13px;
+  }
+
+  .login-container {
+    padding: 25px 0;
+  }
+
+  .login-card {
+    padding: 25px 20px;
+  }
+
+  .page-footer {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+/* Bank branding text */
+.bank-header h2 {
+  color: #ffffff;
+}
+
+.bank-header span {
+  color: #ffffff;
+}
+
+/* Bank branding text */
+.bank-header h2 {
+  color: #ffffff;
+}
+
+.bank-header span {
+  color: #ffffff;
+}
+
+.welcome-section h1 .ultra-green {
+  color: #39FF14;
+  background: none;
+  -webkit-text-fill-color: #39FF14;
+}
+
+/* ===== BANKING DASHBOARD ===== */
+
+.dashboard-page {
+  min-height: 100vh;
+  background: #f3f5fa;
+  color: #17233b;
+}
+
+.dashboard-header {
+  min-height: 90px;
+  background: #101b35;
+  padding: 18px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 3px solid transparent;
+  border-image: linear-gradient(
+    90deg, #ff3158, #ff9f1c, #f9e547,
+    #39ff14, #16c8ff, #a855f7
+  ) 1;
+}
+
+.dashboard-brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.dashboard-brand h2 {
+  color: #ffffff;
+  margin: 0;
+  font-size: 17px;
+  letter-spacing: 1.4px;
+}
+
+.dashboard-brand span {
+  color: #ffffff;
+  font-size: 11px;
+  letter-spacing: 4px;
+}
+
+.logout-button {
+  background: transparent;
+  color: #ffffff;
+  border: 1px solid #71809f;
+  border-radius: 8px;
+  padding: 11px 22px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.logout-button:hover {
+  background: #7655e8;
+  border-color: #7655e8;
+}
+
+.dashboard-content {
+  width: 84%;
+  max-width: 1180px;
+  margin: 40px auto;
+}
+
+.dashboard-welcome {
+  margin-bottom: 28px;
+}
+
+.dashboard-welcome p {
+  color: #7655e8;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+}
+
+.dashboard-welcome h1 {
+  color: #14213d;
+  font-size: 30px;
+  margin: 0 0 8px;
+}
+
+.dashboard-welcome span {
+  color: #71809a;
+}
+
+.balance-card {
+  background: linear-gradient(120deg, #14213d, #263e70, #5941a8);
+  color: #ffffff;
+  padding: 30px;
+  border-radius: 18px;
+  margin-bottom: 38px;
+  box-shadow: 0 12px 30px rgba(20, 33, 61, 0.16);
+}
+
+.balance-card p {
+  color: #c6d1e9;
+  font-size: 12px;
+  letter-spacing: 2px;
+  font-weight: 700;
+}
+
+.balance-card h2 {
+  font-size: 38px;
+  margin: 12px 0;
+}
+
+.balance-card span {
+  color: #39ff14;
+  font-size: 13px;
+}
+
+.services-section h2,
+.transactions-section h2 {
+  font-size: 22px;
+  margin-bottom: 8px;
+  color: #17233b;
+}
+
+.services-section > p {
+  color: #71809a;
+  margin-bottom: 22px;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.service-card {
+  position: relative;
+  background: #ffffff;
+  border: 1px solid #e4e8f1;
+  border-radius: 14px;
+  min-height: 135px;
+  padding: 22px;
+  text-align: left;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.service-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(30, 45, 80, 0.1);
+  border-color: #a895f3;
+}
+
+.service-icon {
+  color: #7655e8;
+  font-size: 27px;
+}
+
+.service-card strong {
+  color: #17233b;
+  font-size: 15px;
+}
+
+.service-arrow {
+  position: absolute;
+  right: 20px;
+  bottom: 20px;
+  color: #7655e8;
+  font-size: 20px;
+}
+
+.service-message {
+  position: relative;
+  margin-top: 28px;
+  padding: 28px;
+  background: #ffffff;
+  border: 1px solid #dce5df;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 8px 24px rgba(30, 45, 80, 0.06);
+}
+
+.service-message h2 {
+  color: #17233b;
+  margin: 12px 0;
+}
+
+.service-message p {
+  color: #23844a;
+  font-weight: 600;
+}
+
+.service-message > span {
+  color: #71809a;
+  font-size: 12px;
+}
+
+.close-message {
+  position: absolute;
+  right: 16px;
+  top: 12px;
+  border: none;
+  background: transparent;
+  font-size: 25px;
+  cursor: pointer;
+  color: #71809a;
+}
+
+.transactions-section {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 15px;
+  margin-top: 38px;
+  border: 1px solid #e4e8f1;
+}
+
+.transaction-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 0;
+  border-bottom: 1px solid #edf0f5;
+}
+
+.transaction-row:last-child {
+  border-bottom: none;
+}
+
+.transaction-row p {
+  color: #8994a8;
+  font-size: 12px;
+  margin-top: 5px;
+}
+
+.debit-amount {
+  color: #e34e65;
+}
+
+.credit-amount {
+  color: #209c62;
+}
+
+@media (max-width: 650px) {
+  .dashboard-header {
+    padding: 16px 5%;
+  }
+
+  .dashboard-brand h2 {
+    font-size: 12px;
+  }
+
+  .dashboard-brand span {
+    font-size: 9px;
+    letter-spacing: 2px;
+  }
+
+  .dashboard-content {
+    width: 90%;
+    margin: 28px auto;
+  }
+
+  .dashboard-welcome h1 {
+    font-size: 24px;
+  }
+
+  .balance-card {
+    padding: 23px;
+  }
+
+  .balance-card h2 {
+    font-size: 30px;
+  }
+
+  .services-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .service-card {
+    min-height: 120px;
+    padding: 16px;
+  }
+
+  .transactions-section {
+    padding: 18px;
+  }
+}
+
+
+/* ===== FULL SCREEN BANKING WEBSITE ===== */
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+.dashboard-page {
+  width: 100%;
+  min-height: 100vh;
+}
+
+.dashboard-content {
+  width: 92%;
+  max-width: 1600px;
+  margin: 45px auto;
+}
+
+.dashboard-header {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 22px 4%;
+}
+
+.dashboard-welcome h1 {
+  font-size: 36px;
+}
+
+.balance-card {
+  min-height: 150px;
+  padding: 38px;
+}
+
+.balance-card h2 {
+  font-size: 46px;
+}
+
+.services-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.service-card {
+  min-height: 165px;
+  padding: 30px;
+}
+
+.service-icon {
+  font-size: 34px;
+}
+
+.service-card strong {
+  font-size: 18px;
+}
+
+.transactions-section {
+  padding: 32px;
+}
+
+.login-container {
+  width: 92%;
+  max-width: 1500px;
+}
+
+@media (min-width: 1400px) {
+  .services-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+
+/* ===== FULL SCREEN BANKING WEBSITE ===== */
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+.dashboard-page {
+  width: 100%;
+  min-height: 100vh;
+}
+
+.dashboard-content {
+  width: 92%;
+  max-width: 1600px;
+  margin: 45px auto;
+}
+
+.dashboard-header {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 22px 4%;
+}
+
+.dashboard-welcome h1 {
+  font-size: 36px;
+}
+
+.balance-card {
+  min-height: 150px;
+  padding: 38px;
+}
+
+.balance-card h2 {
+  font-size: 46px;
+}
+
+.services-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.service-card {
+  min-height: 165px;
+  padding: 30px;
+}
+
+.service-icon {
+  font-size: 34px;
+}
+
+.service-card strong {
+  font-size: 18px;
+}
+
+.transactions-section {
+  padding: 32px;
+}
+
+.login-container {
+  width: 92%;
+  max-width: 1500px;
+}
+
+@media (min-width: 1400px) {
+  .services-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+
+/* Official Standard Trust Bank logo */
+.bank-logo-img {
+  width: 58px;
+  height: 58px;
+  object-fit: contain;
+  display: block;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+.dashboard-brand .bank-logo-img {
+  width: 64px;
+  height: 64px;
+}
